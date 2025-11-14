@@ -1,0 +1,16 @@
+<Trending> -  //div[contains(@class,'home-tab-bar__tab-trending')]/h2
+
+<News> - //div[contains(@class,'home-tab-bar__tab-news')]/h2
+
+
+
+<Potatoz> - //a[contains(@href,'potatozzz')]
+
+
+Pe versiunea care-mi apare mie a site-ului 9GAG, tab-ul Hot nu apare în meniul principal, motiv pentru care nu am puut identifica elementul. Am generat XPath-ul după exemplul celorlalte taburi
+
+ <Hot> - //div[contains(@class,'home-tab-bar__tab-hot')]/h2
+
+
+
+<Old Meme> - //a[contains(@href,'old')]
